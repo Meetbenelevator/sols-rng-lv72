@@ -1,4 +1,4 @@
-#  
+#  smart sol's rng Scripts is the best sol's rng Script, featuring instant win and auto-farm. Safe and powerful for all your needs.
 
 
 
